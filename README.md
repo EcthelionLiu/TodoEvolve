@@ -1,6 +1,6 @@
 <div align="center">
 
-# TodoEvolve: Task-Adaptive Meta-Planning for LLM Agents 🧭
+# [ICML'26] TodoEvolve: Task-Adaptive Meta-Planning for LLM Agents 🧭
 
 [![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)](https://www.python.org/)
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
